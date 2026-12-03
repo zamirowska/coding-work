@@ -15,5 +15,5 @@ def upper_function(word, opt):
     return k
 
 word=input('enter a word and a number')
-answer = upper_function(word, 1)
+answer = upper_function(word,3)
 print(answer)
